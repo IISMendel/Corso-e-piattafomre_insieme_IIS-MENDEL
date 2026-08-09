@@ -132,6 +132,23 @@
   .prompt-list li b{color:var(--green-dark);}
   .prompts-note{max-width:900px;margin:26px auto 0;background:#E8F5E9;border:1px solid var(--green-light);border-radius:10px;padding:18px 24px;font-size:14px;color:var(--green-dark);}
 
+  /* GLOSSARIO */
+  .glossary-section{background:var(--grey-bg);}
+  .glossary-list{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:2px;}
+  .glossary-item{background:var(--white);border:1px solid #e2e2e2;padding:18px 26px;font-size:14.5px;color:var(--text-dark);line-height:1.6;}
+  .glossary-item:first-child{border-radius:10px 10px 0 0;}
+  .glossary-item:last-child{border-radius:0 0 10px 10px;}
+  .glossary-item + .glossary-item{border-top:none;}
+  .glossary-item b{color:var(--green-dark);}
+  .glossary-letter{max-width:900px;margin:34px auto 8px;font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--green);text-transform:uppercase;}
+  .glossary-letter:first-of-type{margin-top:0;}
+
+  /* BIBLIOGRAFIA */
+  .biblio-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+  .biblio-item{background:var(--grey-bg);border:1px solid #e2e2e2;border-left:4px solid var(--green);border-radius:0 10px 10px 0;padding:18px 24px;font-size:14.5px;color:var(--text-dark);line-height:1.55;}
+  .biblio-item .biblio-author{font-weight:700;color:var(--green-dark);}
+  .biblio-item .biblio-title{font-style:italic;}
+
   /* FRAMEWORK / PROMPT ENGINEERING EXPLAINER */
   .framework-box{max-width:900px;margin:0 auto 46px;background:var(--grey-bg);border:1px solid #e2e2e2;border-radius:14px;padding:36px 40px;}
   .framework-intro{font-size:14.5px;color:var(--text-dark);line-height:1.65;margin-bottom:26px;}
@@ -266,6 +283,8 @@
   <a href="#esempi">Esempi in classe</a>
   <a href="#metodologie">Metodologie</a>
   <a href="#prompts">Libreria prompt</a>
+  <a href="#glossario">Glossario</a>
+  <a href="#bibliografia">Bibliografia</a>
 </nav>
 
 <section class="why-section" id="perche">
@@ -804,6 +823,102 @@
 
   <div class="prompts-note">
     <b>Una regola per tutti i prompt:</b> più sei specifico su classe, livello e formato desiderato, migliore sarà il risultato — e va sempre riletto e verificato prima di usarlo con gli studenti.
+  </div>
+</section>
+
+<section class="glossary-section" id="glossario">
+  <h2 class="section-headline">Glossario essenziale dell'IA</h2>
+  <p class="section-sub">I termini più utili per orientarsi, spiegati in modo semplice e in ordine alfabetico — non serve impararli a memoria, basta sapere dove trovarli.</p>
+
+  <div class="glossary-letter">A</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Accessibilità Digitale</b> — Pratiche e strumenti che permettono a ogni studente, comprese le persone con disabilità fisiche o cognitive, di usare le risorse digitali. L'IA la sostiene personalizzando contenuti e materiali didattici.</div>
+    <div class="glossary-item"><b>Analisi dei Dati (Data Analytics)</b> — Esame e interpretazione di grandi quantità di dati per trarne informazioni utili. A scuola aiuta a leggere in modo più preciso le prestazioni degli studenti.</div>
+    <div class="glossary-item"><b>Apprendimento Adattivo</b> — Approccio didattico che modula contenuti, esercizi e livello di difficoltà in base al ritmo, al rendimento e allo stile di apprendimento di ciascuno studente.</div>
+    <div class="glossary-item"><b>Apprendimento Automatico (Machine Learning)</b> — Ramo dell'IA che sviluppa algoritmi capaci di imparare dai dati e migliorare nel tempo; è alla base di funzioni come classificazione, previsione e personalizzazione.</div>
+    <div class="glossary-item"><b>Artificial General Intelligence (AGI)</b> — Forma di IA, ancora teorica, capace di applicare un'intelligenza simile a quella umana a qualsiasi compito o situazione, con piena flessibilità.</div>
+    <div class="glossary-item"><b>Artificial Neural Networks (ANN)</b> — Modelli di calcolo ispirati al funzionamento del cervello, composti da nodi collegati tra loro, usati per riconoscere pattern complessi nei dati.</div>
+    <div class="glossary-item"><b>Assistenti Virtuali</b> — Sistemi basati su IA che aiutano nella ricerca di informazioni, nella pianificazione e nella gestione di compiti quotidiani; a scuola possono supportare sia studenti sia docenti.</div>
+  </div>
+
+  <div class="glossary-letter">B</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Big Data</b> — Enormi volumi di dati che, se analizzati correttamente, permettono di individuare informazioni utili e prendere decisioni più consapevoli.</div>
+  </div>
+
+  <div class="glossary-letter">C</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Chatbot</b> — Programma che simula una conversazione, testuale o vocale. Può rispondere a domande, fornire assistenza e accompagnare l'apprendimento degli studenti.</div>
+    <div class="glossary-item"><b>Cittadinanza Digitale</b> — Insieme di competenze e comportamenti responsabili per muoversi online: gestione della privacy, consapevolezza mediatica, sicurezza informatica e rispetto delle regole etiche.</div>
+  </div>
+
+  <div class="glossary-letter">D</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Data-Driven Instruction</b> — Modo di insegnare che si basa sui dati raccolti dagli studenti tramite strumenti digitali, per orientare le scelte didattiche e migliorarne l'efficacia.</div>
+    <div class="glossary-item"><b>Deep Learning</b> — Sottoinsieme del machine learning che usa reti neurali a più strati per riconoscere pattern complessi; è alla base, ad esempio, del riconoscimento vocale e della visione artificiale.</div>
+  </div>
+
+  <div class="glossary-letter">E</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Elaborazione del Linguaggio Naturale (NLP)</b> — Campo dell'IA dedicato all'interazione tra computer e linguaggio umano, che permette a una macchina di comprendere, analizzare e generare testo.</div>
+    <div class="glossary-item"><b>Etica dell'AI</b> — Riflessione sulle implicazioni sociali ed etiche dell'intelligenza artificiale — privacy, sicurezza, equità — fondamentale quando la si introduce in classe.</div>
+  </div>
+
+  <div class="glossary-letter">G</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Giochi Educativi</b> — Applicazioni basate sull'IA che uniscono apprendimento e gioco, rendendo più coinvolgenti materie diverse, dalla matematica alla storia.</div>
+  </div>
+
+  <div class="glossary-letter">I</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Inclusione e Accessibilità</b> — Uso dell'IA per garantire a ogni studente, a prescindere da capacità o difficoltà, un accesso equo a un'istruzione di qualità, anche tramite supporto personalizzato.</div>
+    <div class="glossary-item"><b>Intelligenza Artificiale (AI)</b> — Disciplina che sviluppa sistemi e algoritmi capaci di percepire, ragionare, apprendere e prendere decisioni in modo simile agli esseri umani.</div>
+    <div class="glossary-item"><b>Intelligenza Artificiale Debole (Weak AI)</b> — IA progettata per svolgere compiti specifici e ben definiti, senza possedere un'intelligenza generale: è la forma più diffusa oggi, compresi i chatbot che usiamo abitualmente.</div>
+    <div class="glossary-item"><b>Intelligenza Artificiale Forte (Strong AI)</b> — IA teorica capace di intelligenza generale applicabile a qualunque compito, con capacità paragonabili a quelle umane; è ancora oggetto di ricerca.</div>
+    <div class="glossary-item"><b>Intelligenza Artificiale Generativa (Generative AI)</b> — IA in grado di creare contenuti originali — testi, immagini, materiali multimediali — a partire da dati di input; utile per generare materiali didattici personalizzati.</div>
+    <div class="glossary-item"><b>Internet delle Cose (IoT)</b> — Rete di dispositivi connessi che raccolgono e condividono dati; a scuola può servire a monitorare ambienti e attività degli studenti.</div>
+  </div>
+
+  <div class="glossary-letter">P</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Pensiero Computazionale</b> — Metodo per risolvere problemi scomponendoli in parti più semplici e traducendoli in algoritmi; insegna a ragionare in modo logico e strutturato.</div>
+    <div class="glossary-item"><b>Personalizzazione dell'Apprendimento</b> — Uso dell'IA per adattare contenuti e attività didattiche alle esigenze di ciascuno studente, migliorandone coinvolgimento e risultati.</div>
+    <div class="glossary-item"><b>Privacy by Design</b> — Approccio alla progettazione di sistemi digitali ed educativi che integra fin dall'inizio le misure di tutela dei dati personali, in linea con la normativa sulla privacy.</div>
+    <div class="glossary-item"><b>Privacy e Sicurezza dei Dati</b> — Protezione dei dati personali degli studenti: l'IA va usata in modo etico e responsabile, rispettandone privacy e sicurezza.</div>
+    <div class="glossary-item"><b>Programmazione</b> — Attività di scrivere istruzioni per un computer con un linguaggio specifico; competenza chiave dell'era digitale, che l'IA può aiutare a insegnare.</div>
+  </div>
+
+  <div class="glossary-letter">R</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Realtà Aumentata (AR)</b> — Tecnologia che sovrappone informazioni digitali al mondo reale, utile per rendere i contenuti didattici più interattivi e contestualizzati.</div>
+    <div class="glossary-item"><b>Realtà Virtuale (VR)</b> — Tecnologia che crea ambienti immersivi con cui lo studente può interagire in modo realistico, per esperienze di apprendimento coinvolgenti.</div>
+    <div class="glossary-item"><b>Robotica</b> — Campo che sviluppa e utilizza robot, spesso insieme all'IA, per svolgere compiti complessi e interagire con l'ambiente fisico.</div>
+    <div class="glossary-item"><b>Robotica Collaborativa (Cobots)</b> — Robot progettati per lavorare a stretto contatto con le persone, anche in contesti didattici, sostenendo attività pratiche e di gruppo.</div>
+    <div class="glossary-item"><b>Robotica Educativa</b> — Uso della robotica nella didattica per insegnare programmazione, problem solving e competenze STEM in modo coinvolgente.</div>
+  </div>
+
+  <div class="glossary-letter">S</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Simulazioni</b> — Applicazioni basate su IA che ricreano situazioni o ambienti reali, permettendo agli studenti di sperimentare e applicare le proprie conoscenze in contesti pratici.</div>
+    <div class="glossary-item"><b>Simulazioni Immersive</b> — Simulazioni potenziate da realtà virtuale o aumentata, che ricreano scenari realistici e permettono di acquisire competenze pratiche in sicurezza.</div>
+  </div>
+
+  <div class="glossary-letter">V</div>
+  <div class="glossary-list">
+    <div class="glossary-item"><b>Valutazione Automatizzata</b> — Uso dell'IA per valutare le prestazioni degli studenti con un'analisi approfondita e un feedback tempestivo, alleggerendo il carico di lavoro dei docenti.</div>
+    <div class="glossary-item"><b>Visione Artificiale (Computer Vision)</b> — Campo dell'IA che analizza e interpreta immagini e video, permettendo alle macchine di riconoscere oggetti, scene e gesti.</div>
+  </div>
+</section>
+
+<section id="bibliografia">
+  <h2 class="section-headline">Bibliografia</h2>
+  <p class="section-sub">I testi utilizzati come riferimento per i contenuti di questo corso.</p>
+  <div class="biblio-list">
+    <div class="biblio-item"><span class="biblio-author">Pattoia, M.</span> — <span class="biblio-title">AI per l'Istruzione</span>.</div>
+    <div class="biblio-item"><span class="biblio-author">Galati, R.</span> — <span class="biblio-title">Insegnare con IA: Strategie, metodi e strumenti per la scuola</span>. (Fonte del capitolo sulle metodologie didattiche potenziate dall'IA.)</div>
+    <div class="biblio-item"><span class="biblio-author">Chiozzi, B.</span> — <span class="biblio-title">Riflessioni sul curricolo digitale</span>.</div>
+    <div class="biblio-item"><span class="biblio-author">Rossi, R.</span> — <span class="biblio-title">Intelligenza artificiale e didattica</span>.</div>
+    <div class="biblio-item"><span class="biblio-author">Tammaro, G.</span> — <span class="biblio-title">IA per la Didattica: Strategie, Strumenti e Buone Pratiche per il Docente Contemporaneo</span>.</div>
   </div>
 </section>
 
@@ -1364,6 +1479,16 @@
   gsap.from(".framework-box",{
     scrollTrigger:{trigger:".framework-box",start:"top 78%"},
     opacity:0,y:30,duration:.7,ease:"power2.out"
+  });
+
+  gsap.from(".glossary-section .glossary-list",{
+    scrollTrigger:{trigger:".glossary-section",start:"top 75%"},
+    opacity:0,y:25,duration:.6,stagger:.06,ease:"power2.out"
+  });
+
+  gsap.from(".biblio-item",{
+    scrollTrigger:{trigger:".biblio-list",start:"top 78%"},
+    opacity:0,y:20,duration:.5,stagger:.08,ease:"power2.out"
   });
 
   gsap.from(".audience-box",{
